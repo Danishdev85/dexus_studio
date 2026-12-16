@@ -1,4 +1,5 @@
-import { motion } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
+import { motion, useInView, animate } from "framer-motion";
 import {
   HiOutlineBriefcase,
   HiOutlineGlobeAlt,
@@ -6,33 +7,60 @@ import {
   HiOutlineCode,
 } from "react-icons/hi";
 
+/* Counts a number up from 0 once the card scrolls into view. */
+function CountUp({ value, suffix }) {
+  const ref = useRef(null);
+  const inView = useInView(ref, { once: true, margin: "-40px" });
+  const [display, setDisplay] = useState(0);
+
+  useEffect(() => {
+    if (!inView) return;
+    const controls = animate(0, value, {
+      duration: 1.6,
+      ease: "easeOut",
+      onUpdate: (v) => setDisplay(Math.round(v)),
+    });
+    return () => controls.stop();
+  }, [inView, value]);
+
+  return (
+    <span ref={ref}>
+      {display}
+      {suffix}
+    </span>
+  );
+}
+
 function Stats() {
 
   const stats = [
     {
       icon: HiOutlineBriefcase,
-      number: "50+",
+      value: 50,
+      suffix: "+",
       title: "Projects Delivered",
       description:
         "Modern digital solutions built for startups and businesses.",
     },
     {
       icon: HiOutlineGlobeAlt,
-      number: "20+",
+      value: 20,
+      suffix: "+",
       title: "Global Clients",
       description:
         "Helping companies transform ideas into digital products.",
     },
     {
       icon: HiOutlineLightningBolt,
-      number: "Fast",
+      text: "Fast",
       title: "MVP Development",
       description:
         "Turning concepts into scalable products efficiently.",
     },
     {
       icon: HiOutlineCode,
-      number: "10+",
+      value: 10,
+      suffix: "+",
       title: "Technologies",
       description:
         "Using modern tools to create powerful experiences.",
@@ -275,7 +303,11 @@ function Stats() {
                     font-bold
                     text-[#3C3489]
                   ">
-                    {stat.number}
+                    {stat.value !== undefined ? (
+                      <CountUp value={stat.value} suffix={stat.suffix} />
+                    ) : (
+                      stat.text
+                    )}
                   </h3>
 
 

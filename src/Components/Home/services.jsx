@@ -236,6 +236,8 @@ function Services() {
                     border-[#3C3489]/10
                     shadow-lg
                     hover:-translate-y-3
+                    hover:border-[#D4537E]/50
+                    hover:shadow-[0_20px_60px_-15px_rgba(127,119,221,0.45)]
                     transition-all
                     duration-300
                     overflow-hidden

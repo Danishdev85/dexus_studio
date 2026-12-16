@@ -33,7 +33,7 @@ export default function TermsContent() {
           className="rounded-[36px] border border-white/60 bg-white/80 p-10 md:p-14 shadow-2xl backdrop-blur-xl"
         >
 
-          <div className="prose prose-lg max-w-none prose-headings:text-[#3C3489] prose-p:text-gray-600">
+          <div className="max-w-none space-y-6 text-base leading-8 text-gray-600 md:text-lg [&_strong]:font-bold [&_strong]:text-[#3C3489]">
 
             <p>
               <strong>Last Updated:</strong> January 2026

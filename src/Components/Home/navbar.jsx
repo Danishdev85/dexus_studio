@@ -50,7 +50,7 @@ export default function Navbar() {
           {/* CTA Button */}
           <Link
             to="/contact"
-            className="hidden md:block bg-[#EF9F27] hover:bg-[#8500a0] transition-all duration-300 text-white font-semibold px-6 py-3 rounded-full shadow-lg hover:scale-105"
+            className="hidden md:block bg-[#EF9F27] hover:bg-[#D4537E] transition-all duration-300 text-white font-semibold px-6 py-3 rounded-full shadow-lg hover:scale-105"
           >
             Get Started
           </Link>

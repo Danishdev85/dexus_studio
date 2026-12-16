@@ -22,7 +22,6 @@ const automationFeatures = [
   "Workflow Automation",
   "CRM Integration",
   "Email Automation",
-  "WhatsApp Automation",
   "Lead Qualification",
   "Task Scheduling",
   "Smart Notifications",

@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import {
   HiOutlineArrowRight,
   HiOutlineSparkles,
+  HiOutlineCloud,
 } from "react-icons/hi";
 import { Link } from "react-router-dom";
 
@@ -98,6 +99,11 @@ export default function ServicesHero() {
 
             <HiOutlineSparkles className="text-[#7F77DD]" />
 
+            <span className="text-sm font-semibold text-[#3C3489]">
+
+              AI-Powered Digital Studio
+
+            </span>
 
           </div>
 
@@ -293,7 +299,7 @@ export default function ServicesHero() {
             className="absolute bottom-8 right-2 scale-75 rounded-3xl border border-white bg-white/90 px-4 py-4 shadow-xl backdrop-blur-xl sm:scale-90 lg:bottom-12 lg:right-6 lg:scale-100"
           >
 
-            <div className="text-4xl">☁️</div>
+            <HiOutlineCloud size={40} className="text-[#7F77DD]" />
 
             <h3 className="mt-3 font-bold text-[#3C3489]">
 

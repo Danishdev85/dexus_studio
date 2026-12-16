@@ -218,30 +218,6 @@ function Approach() {
 
 
 
-          {/* Center Core */}
-
-
-          <motion.div
-
-            animate={{
-              scale:[1,1.08,1]
-            }}
-
-            transition={{
-              duration:3,
-              repeat:Infinity
-            }}
-
-          >
-
-          </motion.div>
-
-
-
-
-
-
-
           {/* Cards */}
 
           <div className="

@@ -220,7 +220,6 @@ export default function IndustriesHero() {
                   "E-Commerce",
                   "Education",
                   "Finance",
-                  "Restaurants",
                 ].map((industry, index) => (
 
                   <motion.div
@@ -268,7 +267,7 @@ export default function IndustriesHero() {
 
             <h4 className="font-bold text-[#3C3489]">
 
-              7 Industries
+              5 Industries
 
             </h4>
 

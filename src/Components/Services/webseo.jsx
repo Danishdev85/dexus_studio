@@ -3,8 +3,6 @@ import {
   HiOutlineCode,
   HiOutlineGlobeAlt,
   HiOutlineCheckCircle,
-  HiOutlineTrendingUp,
-  HiOutlineLightningBolt,
 } from "react-icons/hi";
 
 const webFeatures = [
@@ -296,7 +294,7 @@ export default function WebSeo() {
 
                 <h4 className="text-3xl font-bold text-[#7F77DD]">
 
-                  100+
+                  50+
 
                 </h4>
 

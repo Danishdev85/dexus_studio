@@ -135,7 +135,7 @@ export default function Philosophy() {
                 whileHover={{ x: 8 }}
                 className="flex items-center gap-5 rounded-2xl bg-white p-6 shadow-md border border-[#7F77DD]/10"
               >
-                <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-[#a401aa] to-[#ff00d4] text-white shadow-lg">
+                <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-[#7F77DD] to-[#D4537E] text-white shadow-lg">
                   <HiOutlineLightBulb size={30} />
                 </div>
 
@@ -155,7 +155,7 @@ export default function Philosophy() {
                 whileHover={{ x: 8 }}
                 className="flex items-center gap-5 rounded-2xl bg-white p-6 shadow-md border border-[#D4537E]/10"
               >
-                <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-[#a035a3] to-[#7F77DD] text-white shadow-lg">
+                <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-[#D4537E] to-[#7F77DD] text-white shadow-lg">
                   <HiOutlineChip size={30} />
                 </div>
 
@@ -175,7 +175,7 @@ export default function Philosophy() {
                 whileHover={{ x: 8 }}
                 className="flex items-center gap-5 rounded-2xl bg-white p-6 shadow-md border border-[#EF9F27]/10"
               >
-                <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-[#8d00b1] to-[#D4537E] text-white shadow-lg">
+                <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-br from-[#3C3489] to-[#D4537E] text-white shadow-lg">
                   <HiOutlineSparkles size={30} />
                 </div>
 

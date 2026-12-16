@@ -33,7 +33,7 @@ export default function PrivacyContent() {
           className="rounded-[36px] border border-white/60 bg-white/80 p-10 md:p-14 shadow-2xl backdrop-blur-xl"
         >
 
-          <div className="prose prose-lg max-w-none prose-headings:text-[#3C3489] prose-p:text-gray-600">
+          <div className="max-w-none space-y-6 text-base leading-8 text-gray-600 md:text-lg [&_strong]:font-bold [&_strong]:text-[#3C3489]">
 
             <p>
               <strong>Last Updated:</strong> January 2026
@@ -54,11 +54,10 @@ export default function PrivacyContent() {
               your name, email address, phone number, company information,
               project details, and any other information submitted through
               contact forms, consultation requests, or direct communication.
-              Additionally, certain technical information such as your IP
-              address, browser type, device information, operating system,
-              referral source, and website usage statistics may be collected
-              automatically through analytics tools and cookies to help us
-              improve our services and user experience.
+              Certain technical information such as your IP address, browser
+              type, device information and operating system may be visible to
+              our hosting provider in standard server logs. We do not run
+              analytics tools and we do not set cookies.
             </p>
 
             <p>
@@ -73,19 +72,20 @@ export default function PrivacyContent() {
 
             <p>
               Dexus Studios may use trusted third-party service providers to
-              assist with website hosting, analytics, communication, scheduling,
-              payment processing, cloud infrastructure, and other operational
-              requirements. These providers only receive information necessary
-              to perform their services and are required to maintain appropriate
-              confidentiality and security standards.
+              assist with website hosting, communication, scheduling, cloud
+              infrastructure, and other operational requirements. These
+              providers only receive information necessary to perform their
+              services and are required to maintain appropriate confidentiality
+              and security standards.
             </p>
 
             <p>
-              Cookies and similar technologies may be used to improve website
-              functionality, analyze visitor behavior, remember user
-              preferences, and provide a better browsing experience. You may
-              disable cookies through your browser settings, although doing so
-              may affect certain features of the website.
+              This website does not use cookies and does not run analytics or
+              tracking tools. No usage data is collected automatically and
+              nothing you do on this site is tracked. Messages you send through
+              the contact and consultation forms open WhatsApp directly, so
+              your message is handled by WhatsApp and is not stored on this
+              website.
             </p>
 
             <p>

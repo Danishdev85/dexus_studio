@@ -11,7 +11,6 @@ import {
 import {
   FaLinkedinIn,
   FaInstagram,
-  FaFacebookF,
   FaGithub,
 } from "react-icons/fa";
 

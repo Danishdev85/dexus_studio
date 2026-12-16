@@ -7,36 +7,6 @@ import {
   HiOutlineUser,
 } from "react-icons/hi2";
 
-const dates = [
-  "01",
-  "02",
-  "03",
-  "04",
-  "05",
-  "06",
-  "07",
-  "08",
-  "09",
-  "10",
-  "11",
-  "12",
-  "13",
-  "14",
-  "15",
-  "16",
-  "17",
-  "18",
-  "19",
-  "20",
-  "21",
-  "22",
-  "23",
-  "24",
-  "25",
-  "26",
-  "27",
-];
-
 const times = [
   "09:00 AM",
   "10:00 AM",
@@ -63,6 +33,21 @@ export default function Consultation() {
   const [additionalNotes, setAdditionalNotes] = useState("");
 
   const phoneNumber = "923359200510";
+
+  // Earliest bookable date is today; the input stores an ISO date (YYYY-MM-DD).
+  const today = new Date().toISOString().split("T")[0];
+
+  const formatDate = (isoDate) => {
+    if (!isoDate) return "";
+    const date = new Date(`${isoDate}T00:00:00`);
+    if (Number.isNaN(date.getTime())) return isoDate;
+    return date.toLocaleDateString("en-GB", {
+      weekday: "long",
+      day: "numeric",
+      month: "long",
+      year: "numeric",
+    });
+  };
 
   const handleBooking = () => {
 
@@ -102,7 +87,7 @@ export default function Consultation() {
  *Preferred Consultation*
 
 • Date:
-  ${selectedDate}
+  ${formatDate(selectedDate)}
 • Time:
   ${selectedTime}
 • Meeting Platform:
@@ -125,7 +110,7 @@ Thank you.`;
 
   return (
 
-    <section className="relative overflow-hidden bg-[#FAF9FE] py-32">
+    <section id="consultation" className="relative overflow-hidden bg-[#FAF9FE] py-32">
 
       {/* Background */}
 
@@ -224,28 +209,25 @@ Thank you.`;
 
             </div>
 
-            <div className="mt-10 grid grid-cols-4 gap-4">
+            <label
+              htmlFor="consultation-date"
+              className="mb-3 block text-sm font-semibold text-[#3C3489]"
+            >
+              Pick a date
+            </label>
 
-              {dates.map((day) => (
+            <input
+              id="consultation-date"
+              type="date"
+              min={today}
+              value={selectedDate}
+              onChange={(e) => setSelectedDate(e.target.value)}
+              className="w-full rounded-2xl border border-[#3C3489]/10 bg-[#FAF9FE] px-5 py-4 text-[#3C3489] outline-none transition focus:border-[#7F77DD]"
+            />
 
-                <button
-                  key={day}
-                  type="button"
-                  onClick={() => setSelectedDate(day)}
-                  className={`rounded-2xl py-5 font-semibold transition ${
-                    selectedDate === day
-                      ? "bg-[#7F77DD] text-white shadow-lg"
-                      : "border border-[#3C3489]/10 bg-[#FAF9FE] text-[#3C3489] hover:bg-[#7F77DD] hover:text-white"
-                  }`}
-                >
-
-                  {day}
-
-                </button>
-
-              ))}
-
-            </div>
+            <p className="mt-3 text-sm text-gray-500">
+              Consultations are available Monday to Saturday.
+            </p>
 
             <div className="mt-12">
 
@@ -486,7 +468,7 @@ Thank you.`;
 
                 <p>
                   <strong>Date:</strong>{" "}
-                  {selectedDate || "Not Selected"}
+                  {formatDate(selectedDate) || "Not Selected"}
                 </p>
 
                 <p>

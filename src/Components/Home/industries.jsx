@@ -3,7 +3,7 @@ import {
   HiOutlineHeart,
   HiOutlineShoppingCart,
   HiOutlineAcademicCap,
-  HiOutlineSparkles,
+  HiOutlineCurrencyDollar,
   HiOutlineHome,
 } from "react-icons/hi";
 
@@ -31,10 +31,10 @@ function Industries() {
         "Developing modern learning platforms and digital education solutions.",
     },
     {
-      icon: HiOutlineSparkles,
-      title: "Brands",
+      icon: HiOutlineCurrencyDollar,
+      title: "Finance",
       description:
-        "Helping brands build powerful digital identities and customer experiences.",
+        "Building secure digital banking and fintech platforms that make finance simple and accessible.",
     },
     {
       icon: HiOutlineHome,

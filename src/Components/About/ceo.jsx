@@ -23,7 +23,7 @@ const CEO = () => {
             Meet Our CEO
           </p>
 
-          <h2 className="text-4xl md:text-5xl font-bold text-[#1A1630] leading-tight">
+          <h2 className="text-4xl md:text-5xl font-bold text-[#3C3489] leading-tight">
             Building the Future Through
             <span className="text-[#7F77DD]"> Innovation </span>
             & Technology
@@ -42,7 +42,7 @@ const CEO = () => {
           </p>
 
           <div className="mt-8">
-            <h3 className="text-2xl font-bold text-[#1A1630]">
+            <h3 className="text-2xl font-bold text-[#3C3489]">
               Danish Shahzad
             </h3>
 

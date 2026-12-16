@@ -39,7 +39,7 @@ const contactCards = [
   {
     icon: HiOutlineClock,
     title: "Business Hours",
-    value: "Mon - Fri | 9:00 AM - 6:00 PM",
+    value: "Mon - Sat | 9:00 AM - 7:00 PM (PKT)",
     color: "#3C3489",
     bg: "bg-[#3C3489]/10",
   },

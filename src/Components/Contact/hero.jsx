@@ -1,5 +1,4 @@
 import { motion } from "framer-motion";
-import { Link } from "react-router-dom";
 
 import {
   HiOutlineMail,
@@ -107,8 +106,8 @@ export default function Hero() {
           <div className="mt-16 grid grid-cols-2 lg:grid-cols-4 gap-5">
 
             {[
-              ["200+", "Projects"],
-              ["25+", "Clients"],
+              ["50+", "Projects"],
+              ["20+", "Clients"],
               ["99%", "Satisfaction"],
               ["24/7", "Support"],
             ].map(([value, label]) => (
@@ -245,7 +244,7 @@ export default function Hero() {
 
                 <h4 className="font-bold text-[#3C3489]">
 
-                  hello@dexusstudios.com
+                  danishdev85@gmail.com
 
                 </h4>
 

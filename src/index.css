@@ -1,5 +1,31 @@
 @import "tailwindcss";
 
+/* Tech strip marquee (Home): the track holds the stack twice, so a
+   -50% shift loops seamlessly. Pauses on hover via the component. */
+@keyframes tech-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-tech-marquee {
+  animation: tech-marquee 30s linear infinite;
+}
+
+/* Slow rotation for the hero logo glow (Home hero). */
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 14s linear infinite;
+}
+
 /* Mobile performance (2026-11-14): heavy blur effects make phone browsers
    glitch and paint blank while scrolling. Cap them on small screens only;
    desktop rendering is unchanged. */

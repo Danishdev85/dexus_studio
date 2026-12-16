@@ -32,7 +32,7 @@ const steps = [
   },
 ];
 
-export default function dexusway() {
+export default function DexusWay() {
   return (
     <section className="relative py-32 bg-[#FAF9FE] overflow-hidden">
 
