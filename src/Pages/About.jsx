@@ -5,6 +5,7 @@ import Philosophy from "../Components/About/philosophy";
 import DexusWay from "../Components/About/dexusway";
 import CoreValues from "../Components/About/corevalues";
 import WhyChoose from "../Components/About/whychoose";
+import Technologies from "../Components/About/technologies";
 import CEO from "../Components/About/ceo";
 import Faq from "../Components/About/faq";
 import CTA from "../Components/Home/CTA";
@@ -21,6 +22,7 @@ export default function About() {
         <DexusWay />
         <CoreValues />
         <WhyChoose />
+        <Technologies />
         <CEO />
         <CTA />
         <Faq />

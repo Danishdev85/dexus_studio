@@ -15,6 +15,72 @@
   animation: tech-marquee 30s linear infinite;
 }
 
+/* Tech solar system (About): rings rotate, planets counter-rotate so they
+   stay upright. Transform-only animations, cheap on phones. */
+@keyframes orbit-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-spin-rev {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.animate-orbit-24 {
+  animation: orbit-spin 24s linear infinite;
+}
+
+.animate-orbit-36 {
+  animation: orbit-spin 36s linear infinite;
+}
+
+.animate-orbit-48 {
+  animation: orbit-spin 48s linear infinite;
+}
+
+.animate-orbit-rev-24 {
+  animation: orbit-spin-rev 24s linear infinite;
+}
+
+.animate-orbit-rev-36 {
+  animation: orbit-spin-rev 36s linear infinite;
+}
+
+.animate-orbit-rev-48 {
+  animation: orbit-spin-rev 48s linear infinite;
+}
+
+/* Slow pulse for the Dexus logo sun. */
+@keyframes sun-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.06);
+  }
+}
+
+.animate-sun-pulse {
+  animation: sun-pulse 4s ease-in-out infinite;
+}
+
+/* Respect reduced-motion requests: freeze the loops in place. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit-24,
+  .animate-orbit-36,
+  .animate-orbit-48,
+  .animate-orbit-rev-24,
+  .animate-orbit-rev-36,
+  .animate-orbit-rev-48,
+  .animate-sun-pulse,
+  .animate-tech-marquee {
+    animation-play-state: paused;
+  }
+}
+
 /* Mobile performance (2026-11-14): heavy blur effects make phone browsers
    glitch and paint blank while scrolling. Cap them on small screens only;
    desktop rendering is unchanged. */
