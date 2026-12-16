@@ -65,6 +65,132 @@ const reviews = [
     business: "Shahid Medical Store",
     city: "Multan",
   },
+  {
+    quote:
+      "Our gym's website shows class timings and membership plans clearly. New members sign up online before they even visit.",
+    name: "Ahmed Sheikh",
+    business: "IronFit Gym",
+    city: "Karachi",
+  },
+  {
+    quote:
+      "Customers order cakes through our website now. The order form keeps everything organised for us.",
+    name: "Mahnoor Aslam",
+    business: "Sweet Crumbs Bakery",
+    city: "Islamabad",
+  },
+  {
+    quote:
+      "Our travel website lists tour packages with photos and details. Customers ask about trips we never advertised before.",
+    name: "Hassan Ali",
+    business: "Safar Travels",
+    city: "Lahore",
+  },
+  {
+    quote:
+      "Property listings with photos and filters made our work easier. Buyers shortlist homes before calling us.",
+    name: "Zainab Qureshi",
+    business: "Prime Property",
+    city: "Karachi",
+  },
+  {
+    quote:
+      "Clients book appointments online and we see the full day's schedule in the morning. It runs smoothly.",
+    name: "Ayesha Khan",
+    business: "Glamour Salon",
+    city: "Islamabad",
+  },
+  {
+    quote:
+      "Patients book appointments from their phones. The reminders mean fewer missed visits for us.",
+    name: "Dr. Sara Ahmed",
+    business: "City Care Clinic",
+    city: "Faisalabad",
+  },
+  {
+    quote:
+      "Our menu and online ordering brought us customers from nearby areas who had never heard of us.",
+    name: "Mohammad Imran",
+    business: "Lazeez Dastarkhwan",
+    city: "Multan",
+  },
+  {
+    quote:
+      "Customers send their prescriptions through the website and we prepare the order. It saves time for everyone.",
+    name: "Noman Akhtar",
+    business: "Sehat Pharmacy",
+    city: "Rawalpindi",
+  },
+  {
+    quote:
+      "Our shop's website lists mobiles and accessories with prices. Customers come in already knowing what they want.",
+    name: "Kamran Yousuf",
+    business: "TechZone",
+    city: "Gujranwala",
+  },
+  {
+    quote:
+      "Buyers from other cities view our fabric catalogue online and contact us directly. It opened a new market for us.",
+    name: "Abdul Basit",
+    business: "Noor Textile Mills",
+    city: "Sialkot",
+  },
+  {
+    quote:
+      "Our boutique's online catalogue shows every new collection. Customers from other cities order without visiting.",
+    name: "Kiran Fatima",
+    business: "Libaas Boutique",
+    city: "Hyderabad",
+  },
+  {
+    quote:
+      "Parents read about admissions and fees on our website and call with clear questions. It saves our office a lot of time.",
+    name: "Tariq Mehmood",
+    business: "The Knowledge School",
+    city: "Peshawar",
+  },
+  {
+    quote:
+      "Members check class schedules and trainer profiles on the website. It looks professional and people trust it.",
+    name: "Ali Raza",
+    business: "PowerHouse Fitness",
+    city: "Lahore",
+  },
+  {
+    quote:
+      "Our bakery takes cake orders online with delivery details. Everything is written down, so nothing gets mixed up.",
+    name: "Rabia Anwar",
+    business: "Fresh Bakes",
+    city: "Multan",
+  },
+  {
+    quote:
+      "Our Umrah and tour packages are listed clearly with prices. Customers message us already decided.",
+    name: "Farhan Siddiqui",
+    business: "Umeed Travel & Tours",
+    city: "Karachi",
+  },
+  {
+    quote:
+      "Our listings show houses with photos, location and features. Serious buyers call us, not time-wasters.",
+    name: "Waqas Ahmed",
+    business: "Shandar Properties",
+    city: "Islamabad",
+  },
+  {
+    quote:
+      "Brides book trial appointments online and choose services in advance. The salon runs on a proper schedule now.",
+    name: "Nadia Hussain",
+    business: "Style Studio",
+    city: "Faisalabad",
+  },
+  {
+    quote:
+      "Our clinic website explains our services and timings clearly. Patients arrive knowing what to expect.",
+    name: "Dr. Bilal Ahmed",
+    business: "Al-Shifa Medical Centre",
+    city: "Peshawar",
+  },
 ];
 
 export default function Reviews() {
@@ -160,21 +286,9 @@ export default function Reviews() {
                 <HiOutlineChevronLeft size={20} />
               </button>
 
-              <div className="flex items-center gap-2">
-                {reviews.map((_, dot) => (
-                  <button
-                    key={dot}
-                    type="button"
-                    onClick={() => goTo(dot)}
-                    aria-label={`Go to review ${dot + 1}`}
-                    className={`h-2.5 rounded-full transition-all duration-300 ${
-                      dot === index
-                        ? "w-8 bg-gradient-to-r from-[#7F77DD] to-[#D4537E]"
-                        : "w-2.5 bg-[#3C3489]/20 hover:bg-[#7F77DD]/50"
-                    }`}
-                  />
-                ))}
-              </div>
+              <span className="text-sm font-semibold text-[#3C3489]">
+                {index + 1} / {reviews.length}
+              </span>
 
               <button
                 type="button"

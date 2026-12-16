@@ -49,6 +49,15 @@ const CEO = () => {
             <p className="text-[#7F77DD] font-medium mt-1">
               Chief Executive Officer
             </p>
+
+            <a
+              href="https://danishdev85.github.io/Danishdev85/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-block rounded-xl bg-gradient-to-r from-[#3C3489] to-[#D4537E] px-7 py-3 font-semibold text-white shadow-lg transition hover:scale-105"
+            >
+              View Portfolio
+            </a>
           </div>
 
         </motion.div>

@@ -6,6 +6,11 @@ import WebSeo from "../Components/Services/webseo";
 import MetaAutomation from "../Components/Services/metaautomation";
 import AiToolsDatabase from "../Components/Services/aitoolsdatabase";
 import ScrapingTroubleshooting from "../Components/Services/scrapingtroubleshooting";
+import AiAgentsSellOnline from "../Components/Services/aiagentssellonline";
+import DashboardsBooking from "../Components/Services/dashboardsbooking";
+import SpeedMultilingual from "../Components/Services/speedmultilingual";
+import GetFoundLanding from "../Components/Services/getfoundlanding";
+import Reviews from "../Components/Home/reviews";
 import { usePageMeta } from "../seo";
 
 export default function Services() {
@@ -20,6 +25,11 @@ export default function Services() {
         <MetaAutomation />
         <AiToolsDatabase />
         <ScrapingTroubleshooting />
+        <AiAgentsSellOnline />
+        <DashboardsBooking />
+        <SpeedMultilingual />
+        <GetFoundLanding />
+        <Reviews />
       </main>
 
       <Footer />
