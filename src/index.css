@@ -15,17 +15,6 @@
   animation: tech-marquee 30s linear infinite;
 }
 
-/* Slow rotation for the hero logo glow (Home hero). */
-@keyframes spin-slow {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.animate-spin-slow {
-  animation: spin-slow 14s linear infinite;
-}
-
 /* Mobile performance (2026-11-14): heavy blur effects make phone browsers
    glitch and paint blank while scrolling. Cap them on small screens only;
    desktop rendering is unchanged. */

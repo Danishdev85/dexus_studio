@@ -317,35 +317,27 @@ export default function Hero() {
 
 
 
-          {/* Glass Card with gradient ring and slow-rotating glow */}
+          {/* Glass Card */}
 
 
-          <div className="relative mx-auto w-fit">
+          <div >
 
-            {/* Rotating conic glow behind the logo */}
-            <div className="absolute -inset-10 rounded-full bg-[conic-gradient(from_0deg,#7F77DD,#D4537E,#EF9F27,#3C3489,#7F77DD)] opacity-40 blur-3xl animate-spin-slow" />
 
-            {/* Thin gradient ring around the logo */}
-            <div className="relative rounded-[26px] bg-gradient-to-br from-[#7F77DD] via-[#D4537E] to-[#EF9F27] p-[3px] shadow-2xl">
+            <img
 
-              <img
+              src={heroImage}
 
-                src={heroImage}
+              alt="Dexus Studios — websites, AI agents and custom software for businesses"
 
-                alt="Dexus Studios — websites, AI agents and custom software for businesses"
+              className="
+                rounded-2xl
+                w-[360px]
+                h-[520px]
+                object-cover
+              "
 
-                className="
-                  relative
-                  rounded-[24px]
-                  w-[360px]
-                  h-[520px]
-                  object-cover
-                  bg-black
-                "
+            />
 
-              />
-
-            </div>
 
           </div>
 

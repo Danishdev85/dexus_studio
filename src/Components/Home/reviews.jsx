@@ -37,6 +37,34 @@ const reviews = [
     business: "Siddiqui Fabrics",
     city: "Faisalabad",
   },
+  {
+    quote:
+      "Our restaurant's online menu and table booking brought in customers from outside our area. People find us on Google now.",
+    name: "Bilal Hussain",
+    business: "Hussain BBQ & Restaurant",
+    city: "Rawalpindi",
+  },
+  {
+    quote:
+      "Dexus made our school's website with online admissions. Parents apply from home and we handle everything from one dashboard.",
+    name: "Sana Mir",
+    business: "Mir Grammar School",
+    city: "Lahore",
+  },
+  {
+    quote:
+      "We sell fabric wholesale and our new website shows the full catalogue with prices. Buyers from other cities contact us directly now.",
+    name: "Omar Farooq",
+    business: "Farooq Textiles",
+    city: "Faisalabad",
+  },
+  {
+    quote:
+      "The online store they built for our pharmacy is simple for our older customers to use. Orders come in clearly with all the details.",
+    name: "Hira Shahid",
+    business: "Shahid Medical Store",
+    city: "Multan",
+  },
 ];
 
 export default function Reviews() {
